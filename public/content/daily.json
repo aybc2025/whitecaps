@@ -256,6 +256,24 @@
         "https://www.mlssoccer.com/news/vancouver-whitecaps-complete-round-one-sweep-of-real-salt-lake",
         "https://www.whitecapsfc.com/news/two-down-match-report-powered-by-sophos"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "template": "fact",
+      "title": "מי תהיה היריבה? סן חוזה או יוסטון",
+      "body": "בסדרה בין סן חוזה ליוסטון התוצאה 1:1 במשחקים. סן חוזה ניצחה 2:1 ויוסטון ענתה 3:2. המשחק המכריע יהיה ביום רביעי, והמנצחת תגיע אלינו ל־BC Place.",
+      "facts": [
+        "חצי גמר המערב שלנו: יום ראשון, 6 בדצמבר, ב־BC Place בוונקובר. השעה עדיין לא פורסמה.",
+        "העונה שיחקנו נגד סן חוזה פעמיים: הפסד 1:0 בבית ותיקו 1:1 אצלם.",
+        "מול יוסטון שני משחקי העונה נגמרו ב־1:0 לטובתה. עכשיו זה פלייאוף, התחלה חדשה!",
+        "ב־2017 ניצחנו את סן חוזה 5:0 ב־BC Place בפלייאוף."
+      ],
+      "big": "1:1",
+      "bigLabel": "מצב הסדרה: סן חוזה מול יוסטון",
+      "sources": [
+        "https://www.whitecapsfc.com/news/western-conference-semifinal-december-6",
+        "https://www.mlssoccer.com/playoffs/2026/news/houston-dynamo-hope-game-2-heroics-can-propel-us-further"
+      ]
     }
   ]
 }
