@@ -121,7 +121,20 @@ https URL). Optional on any entry: `pollRef` (date of an earlier poll) + `pollAn
 
 ## squad.json
 
-Update only for real changes: a new starting XI pattern before a game (use the most
-recent confirmed lineup and update `sourceHe`), a season-total `goals` change, a player
-leaving. Exactly 11 `starters` with `x`/`y` (0–100, our goal at the bottom, y≈90).
-Facts must stay true and sourced.
+**After every game** (the morning-after `recap` run), update `squad.json` to match what
+happened, using the official match report (whitecapsfc.com / mlssoccer.com) as the source:
+
+- `starters` / `formation` / `sourceHe`: the XI that actually started the game, with
+  `x`/`y` for the formation used. Players who dropped out of the XI move to `others`
+  (and the reverse). Keep exactly 11 starters, `x`/`y` 0–100, our goal at the bottom,
+  y≈90. Positions (`posHe`) follow what the player did in that game.
+- `goals`: season totals, raised only for goals the report confirms (set `null` if the
+  total isn't in a source you read).
+- `factHe` of a player: refresh it when the game gave a new true fact (a goal, an
+  assist, a record, a big save). Short, kind, no graphic injury details; a player who
+  missed the game is simply not in the XI (no explanation unless the club announced it).
+- A player who left the club is removed.
+
+Also update `squad.json` before a game if the official XI is announced and differs from
+the last one. Update `updated` each time. Facts must stay true and sourced (add the match
+report URL to that day's card `sources`).
