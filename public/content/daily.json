@@ -274,6 +274,59 @@
         "https://www.whitecapsfc.com/news/western-conference-semifinal-december-6",
         "https://www.mlssoccer.com/playoffs/2026/news/houston-dynamo-hope-game-2-heroics-can-propel-us-further"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "template": "quiz",
+      "title": "חידון: גיבורי משחק 2 ביוטה",
+      "body": "ניצחנו 1:0 ועלינו לחצי גמר המערב. כמה זכרתם מהמשחק?",
+      "questions": [
+        {
+          "q": "מי שמר על שער נקי ושבר שיא של המועדון?",
+          "options": [
+            "יוהיי טקאוקה",
+            "איזק בומר",
+            "טייט ג׳ונסון"
+          ],
+          "answer": 0,
+          "explain": "יוהיי טקאוקה הגיע לשער הנקי ה־52 שלו וניצח את השיא הקודם של המועדון!"
+        },
+        {
+          "q": "מי הבקיע את השער היחיד במשחק, בדקה 58?",
+          "options": [
+            "ריאן גולד",
+            "עמנואל סבי",
+            "ברונו קאיסדו"
+          ],
+          "answer": 1,
+          "explain": "עמנואל סבי החליק את הכדור פנימה אחרי כדור מדויק של ברונו קאיסדו."
+        },
+        {
+          "q": "מי גירש כדור מקו השער ברגעים האחרונים?",
+          "options": [
+            "אנדרס קובאס",
+            "טריסטן בלאקמון",
+            "מטיאס לבורדה"
+          ],
+          "answer": 2,
+          "explain": "מטיאס לבורדה זינק וגרש את הכדור בראשו, כמעט כמו שער!"
+        },
+        {
+          "q": "מתי וכמה משחקים נשחק בחצי גמר המערב?",
+          "options": [
+            "משחק אחד ביום ראשון, 6.12",
+            "שלושה משחקים בסיאטל",
+            "משחק אחד ביום שישי ביוטה"
+          ],
+          "answer": 0,
+          "explain": "משחק אחד, ב־6 בדצמבר ב־BC Place. המנצחת עולה לגמר המערב!"
+        }
+      ],
+      "sources": [
+        "https://www.whitecapsfc.com/news/two-down-match-report-powered-by-sophos",
+        "https://www.mlssoccer.com/news/vancouver-whitecaps-complete-round-one-sweep-of-real-salt-lake",
+        "https://www.whitecapsfc.com/news/western-conference-semifinal-december-6"
+      ]
     }
   ]
 }
