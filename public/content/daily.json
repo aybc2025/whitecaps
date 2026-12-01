@@ -327,6 +327,29 @@
         "https://www.mlssoccer.com/news/vancouver-whitecaps-complete-round-one-sweep-of-real-salt-lake",
         "https://www.whitecapsfc.com/news/western-conference-semifinal-december-6"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "template": "poll",
+      "title": "מי תהיה היריבה שלנו?",
+      "body": "מחר בערב ב־8:00 סן חוזה ויוסטון משחקות משחק מכריע בסן חוזה. מי שמפסידה, העונה שלה נגמרת. מי שמנצחת תבוא לשחק נגדנו ב־BC Place ביום ראשון 6.12 בשעה 4:30.",
+      "question": "מי לדעתך תנצח מחר ותשחק נגד וייטקאפס?",
+      "options": [
+        {
+          "id": "SJ",
+          "label": "סן חוזה"
+        },
+        {
+          "id": "HOU",
+          "label": "יוסטון"
+        }
+      ],
+      "afterPickHe": "מחרתיים בבוקר נגלה מי ניצחה!",
+      "sources": [
+        "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
+        "https://www.mlssoccer.com/news/san-jose-earthquakes-vs-houston-dynamo-how-to-watch-stream-round-one-game-3",
+        "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-semifinals"
+      ]
     }
   ]
 }

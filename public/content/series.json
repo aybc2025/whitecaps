@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "eliminated": false,
   "currentStage": "csf",
   "opponent": null,
@@ -18,8 +18,7 @@
   "games": [
     {
       "n": 1,
-      "kickoff": "2026-12-06T19:00:00-07:00",
-      "timeTbd": true,
+      "kickoff": "2026-12-06T16:30:00-07:00",
       "home": true,
       "venueHe": "BC Place",
       "ifNeeded": false,
