@@ -350,6 +350,24 @@
         "https://www.mlssoccer.com/news/san-jose-earthquakes-vs-houston-dynamo-how-to-watch-stream-round-one-game-3",
         "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-semifinals"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "template": "fact",
+      "title": "הלילה מגלים מי תהיה היריבה שלנו",
+      "body": "הלילה בשמונה בערב סן חוזה ויוסטון משחקות משחק מכריע בסן חוזה. כל אחת ניצחה פעם אחת. אם אחרי 90 דקות עדיין תיקו, יהיו פנדלים! מחר נדע מי תבוא אלינו.",
+      "facts": [
+        "משחק 1: סן חוזה ניצחה 2:1. משחק 2: יוסטון ניצחה 3:2 עם שער בדקה ה־94!",
+        "אנחנו משחקים ביום ראשון, 6 בדצמבר, ב־4:30 אחר הצהריים ב־BC Place. הקומה העליונה נפתחה לאוהדים!",
+        "ל־27,000 האוהדים הראשונים שיגיעו ביום ראשון מחכה מגבת עידוד מיוחדת.",
+        "בעונה הסדירה קבענו שיאי מועדון ב־MLS: 64 נקודות, 19 ניצחונות ו־74 שערים!"
+      ],
+      "big": "64",
+      "bigLabel": "נקודות בעונה: שיא מועדון!",
+      "sources": [
+        "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
+        "https://www.mlssoccer.com/news/san-jose-earthquakes-vs-houston-dynamo-how-to-watch-stream-round-one-game-3"
+      ]
     }
   ]
 }
