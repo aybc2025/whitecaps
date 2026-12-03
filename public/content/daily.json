@@ -368,6 +368,76 @@
         "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
         "https://www.mlssoccer.com/news/san-jose-earthquakes-vs-houston-dynamo-how-to-watch-stream-round-one-game-3"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "template": "quiz",
+      "title": "סן חוזה מגיעה לוונקובר!",
+      "body": "אתמול בלילה סן חוזה ניצחה את יוסטון 3:1 ועלתה לחצי גמר המערב. ביום ראשון 6.12 ב־4:30 היא תשחק נגדנו ב־BC Place. בואו נכיר את היריבה!",
+      "pollRef": "2026-12-01",
+      "pollAnswer": "SJ",
+      "pollRightHe": "צדקת! סן חוזה ניצחה ותבוא אלינו.",
+      "pollWrongHe": "הפעם סן חוזה ניצחה. היה ניחוש אמיץ!",
+      "questions": [
+        {
+          "q": "מי הבקיע שני שערים לסן חוזה אתמול?",
+          "options": [
+            "פרסטון ג׳אד",
+            "אוסני בודה",
+            "אדוארד לוון"
+          ],
+          "answer": 0,
+          "explain": "פרסטון ג׳אד הבקיע כבר בדקה 3, ושוב בנגיחה בדקה 82. הוא נבחר לשחקן המשחק."
+        },
+        {
+          "q": "מי המאמן של סן חוזה?",
+          "options": [
+            "ברוס ארנה",
+            "ארל אדוארדס",
+            "פרסטון ג׳אד"
+          ],
+          "answer": 0,
+          "explain": "ברוס ארנה. בזכות הניצחון אתמול סן חוזה עלתה שלב בפלייאוף בפעם הראשונה מאז 2010."
+        },
+        {
+          "q": "מה קרה בפעם היחידה שנפגשנו עם סן חוזה בפלייאוף, ב־2017?",
+          "options": [
+            "וייטקאפס ניצחו 5:0",
+            "תיקו 1:1",
+            "סן חוזה ניצחה 1:0"
+          ],
+          "answer": 0,
+          "explain": "זה היה ב־BC Place, וניקולס מסקידה הבקיע פעמיים!"
+        },
+        {
+          "q": "איך נגמרו שני המשחקים מול סן חוזה בעונה הסדירה?",
+          "options": [
+            "הפסד 1:0 בבית ותיקו 1:1",
+            "שני ניצחונות שלנו",
+            "שני תיקו 0:0"
+          ],
+          "answer": 0,
+          "explain": "סן חוזה היא יריבה קשה! לכן חשוב לעודד חזק ביום ראשון."
+        },
+        {
+          "q": "באיזו שעה מתחיל המשחק ביום ראשון?",
+          "options": [
+            "4:30 אחר הצהריים",
+            "8:00 בבוקר",
+            "10:00 בלילה"
+          ],
+          "answer": 0,
+          "explain": "ב־4:30 ב־BC Place. ל־27,000 האוהדים הראשונים מחכה מגבת עידוד!"
+        }
+      ],
+      "sources": [
+        "https://www.mlssoccer.com/playoffs/2026/news/san-jose-earthquakes-power-past-houston-dynamo-in-decisive-game-3",
+        "https://sports.yahoo.com/soccer/articles/judd-bouda-lead-earthquakes-3-052358675.html",
+        "https://www.houstondynamofc.com/news/houston-dynamo-fc-fall-in-round-one-best-of-3-series-to-the-san-jose-earthquakes",
+        "https://www.whitecapsfc.com/news/western-conference-semifinal-december-6",
+        "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
+        "https://www.mlssoccer.com/competitions/mls-regular-season/news/vancouver-whitecaps-5-san-jose-earthquakes-0-mls-cup-playoffs-recap"
+      ]
     }
   ]
 }
