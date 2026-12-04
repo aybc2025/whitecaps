@@ -438,6 +438,27 @@
         "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
         "https://www.mlssoccer.com/competitions/mls-regular-season/news/vancouver-whitecaps-5-san-jose-earthquakes-0-mls-cup-playoffs-recap"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "template": "fact",
+      "title": "עוד 3 ניצחונות עד הגביע!",
+      "body": "נשארו שלושה שלבים, ובכל אחד יש משחק אחד בלבד: רק המנצחת ממשיכה. חצי גמר המערב ביום ראשון, גמר המערב בשבוע הבא, וגמר MLS ב־18 בדצמבר. כל ניצחון מקרב אותנו לגביע!",
+      "facts": [
+        "ביום ראשון 6.12 ב־4:30 אחר הצהריים משחקים נגד סן חוזה ב־BC Place. מי שמנצחת עולה לגמר המערב.",
+        "אם יהיה תיקו אחרי 90 דקות, יש הארכה של פעמיים 15 דקות. ואם עדיין תיקו? פנדלים!",
+        "אם ננצח, בגמר המערב ב־11 או 12 בדצמבר נפגוש את דאלאס או את סנט לואיס, ושוב נשחק בבית שלנו!",
+        "בשנה שעברה וייטקאפס הגיעו לגמר MLS בפעם הראשונה בהיסטוריה. השנה הם רוצים לחזור לגמר.",
+        "בריאן וייט הבקיע 20 שערים העונה. תומאס מילר הבקיע 9 ובישל 8, ואדייר אוקמפו בישל 12!"
+      ],
+      "big": "3",
+      "bigLabel": "ניצחונות עד הגביע",
+      "sources": [
+        "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-san-jose-earthquakes-how-to-watch-stream-western-conference-semifinal",
+        "https://sports.yahoo.com/soccer/articles/vancouver-whitecaps-vs-san-jose-222300159.html",
+        "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
+        "https://www.whitecapsfc.com/playoffs"
+      ]
     }
   ]
 }
