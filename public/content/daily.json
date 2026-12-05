@@ -459,6 +459,26 @@
         "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
         "https://www.whitecapsfc.com/playoffs"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "template": "signMaker",
+      "title": "שלט לחצי גמר המערב",
+      "body": "מחר ב־4:30 אחר הצהריים משחקים נגד סן חוזה ב־BC Place. מצפים ליותר מ־30,000 אוהדים! מי שמנצחת עולה לגמר המערב. הערב מכינים שלט, ומחר מעודדים בקול רם.",
+      "phrases": [
+        "קדימה וייטקאפס!",
+        "הגל עולה!",
+        "עוד צעד לגמר המערב!",
+        "הכחול מנצח!",
+        "כולם ל־BC Place!",
+        "ביחד עד הגביע!",
+        "וייטקאפס, אנחנו איתכם!"
+      ],
+      "sources": [
+        "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal",
+        "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-now-frontunner-to-host-mls-cup-2026",
+        "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-san-jose-earthquakes-5-biggest-storylines-for-western-conference-semifinal"
+      ]
     }
   ]
 }
