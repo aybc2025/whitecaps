@@ -479,6 +479,25 @@
         "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-now-frontunner-to-host-mls-cup-2026",
         "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-san-jose-earthquakes-5-biggest-storylines-for-western-conference-semifinal"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "template": "matchDay",
+      "stage": "csf",
+      "gameN": 1,
+      "title": "היום משחקים! וייטקאפס נגד סן חוזה",
+      "body": "היום ב־4:30 אחר הצהריים משחקים נגד סן חוזה ב־BC Place, ומי שמנצחת עולה לגמר המערב! וייטקאפס הבקיעו 74 שערים העונה, השני בגודלו בליגה. סן חוזה ניצחה אותנו 1:0 במרץ, ובמאי היה תיקו 1:1. בפלייאוף הכול מתחיל מחדש, והיציע העליון נפתח לאוהדים!",
+      "checklist": [
+        "ללבוש משהו כחול",
+        "לקחת את השלט שהכנו",
+        "לנחש מה תהיה התוצאה",
+        "ללחוץ על כפתור הגול כשנבקיע"
+      ],
+      "sources": [
+        "https://www.foxsports.com/articles/soccer/vancouver-whitecaps-look-for-20th-win-of-season-play-the-san-jose-earthquakes",
+        "https://canadiansoccerdaily.com/2026/12/05/vancouver-whitecaps-control-mls-cup-fate-at-bc-place-host-san-jose-earthquakes-in-west-semis",
+        "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal"
+      ]
     }
   ]
 }
