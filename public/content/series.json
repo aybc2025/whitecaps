@@ -1,24 +1,19 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "eliminated": false,
-  "currentStage": "csf",
-  "opponent": "SJ",
+  "currentStage": "cf",
+  "opponent": "STL",
   "candidates": [
     {
-      "id": "SJ",
-      "nameHe": "סן חוזה",
-      "cityHe": "סן חוזה"
-    },
-    {
-      "id": "HOU",
-      "nameHe": "יוסטון",
-      "cityHe": "יוסטון"
+      "id": "STL",
+      "nameHe": "סנט לואיס",
+      "cityHe": "סנט לואיס"
     }
   ],
   "games": [
     {
       "n": 1,
-      "kickoff": "2026-12-06T16:30:00-07:00",
+      "kickoff": "2026-12-12T19:00:00-07:00",
       "home": true,
       "venueHe": "BC Place",
       "ifNeeded": false,

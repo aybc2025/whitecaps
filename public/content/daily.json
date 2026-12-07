@@ -498,6 +498,26 @@
         "https://canadiansoccerdaily.com/2026/12/05/vancouver-whitecaps-control-mls-cup-fate-at-bc-place-host-san-jose-earthquakes-in-west-semis",
         "https://www.whitecapsfc.com/news/430pm-pct-western-conference-semifinal"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "template": "recap",
+      "stage": "csf",
+      "gameN": 1,
+      "title": "ניצחנו 4:2 ועולים לגמר המערב!",
+      "us": 4,
+      "them": 2,
+      "pensUs": null,
+      "pensThem": null,
+      "opponentHe": "סן חוזה",
+      "body": "תומאס מילר הבקיע פעמיים וראיין גולד הבקיע שער ובישל. סן חוזה עלתה ליתרון 2:1, אבל וייטקאפס חזרו חזק במחצית השנייה. בריאן וייט נכנס מהספסל והבקיע בראש את השער הרביעי. 33,123 אוהדים ב־BC Place חגגו איתנו!",
+      "nextHe": "גמר המערב: שבת 12.12 ב־7:00 בערב ב־BC Place נגד סנט לואיס. המנצחת עולה לגמר MLS ב־18.12.",
+      "sources": [
+        "https://canadiansoccerdaily.com/2026/12/07/vancouver-whitecaps-control-mls-cup-fate-beat-san-jose-earthquakes-in-west-semi",
+        "https://fieldlevelmedia.com/mls/whitecaps-rally-past-earthquakes-will-host-st-louis-in-west-final/",
+        "https://sookenewsmirror.com/2026/12/06/vancouver-whitecaps-shatter-earthquakes-playoff-dreams-in-4-2-win/",
+        "https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12"
+      ]
     }
   ]
 }
