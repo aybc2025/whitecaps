@@ -518,6 +518,73 @@
         "https://sookenewsmirror.com/2026/12/06/vancouver-whitecaps-shatter-earthquakes-playoff-dreams-in-4-2-win/",
         "https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "template": "quiz",
+      "title": "מכירים את סנט לואיס?",
+      "body": "בשבת ב־7:00 בערב משחקים בגמר המערב נגד סנט לואיס, ב־BC Place. בואו נכיר את היריבה!",
+      "questions": [
+        {
+          "q": "כמה פעמים סנט לואיס הגיעה לגמר המערב לפני השנה?",
+          "options": [
+            "אף פעם",
+            "פעמיים",
+            "חמש פעמים"
+          ],
+          "answer": 0,
+          "explain": "זו הפעם הראשונה שלה! ביום ראשון היא ניצחה את דאלאס 2:0 ועלתה."
+        },
+        {
+          "q": "רומן בירקי הוא השוער של סנט לואיס. מאיזו מדינה הוא?",
+          "options": [
+            "ברזיל",
+            "שווייץ",
+            "יפן"
+          ],
+          "answer": 1,
+          "explain": "הוא משווייץ. בשני המשחקים האחרונים שלו בפלייאוף הוא לא ספג אף שער."
+        },
+        {
+          "q": "איך נגמרו שני המשחקים שלנו נגדם בעונה הרגילה?",
+          "options": [
+            "ניצחנו פעמיים",
+            "שני משחקי תיקו",
+            "הפסד אחד ותיקו אחד"
+          ],
+          "answer": 2,
+          "explain": "בספטמבר הם ניצחו 3:1, ובאוקטובר היה 0:0. בשבת יש הזדמנות חדשה!"
+        },
+        {
+          "q": "סיימון בכר הבקיע לסנט לואיס נגד דאלאס. באיזו קבוצה הוא שיחק בעבר?",
+          "options": [
+            "וייטקאפס",
+            "סיאטל",
+            "סן חוזה"
+          ],
+          "answer": 0,
+          "explain": "נכון, הוא שיחק פעם אצלנו, בוייטקאפס!"
+        },
+        {
+          "q": "אם ננצח בשבת, איפה יהיה גמר MLS?",
+          "options": [
+            "בסנט לואיס",
+            "בדאלאס",
+            "אצלנו ב־BC Place"
+          ],
+          "answer": 2,
+          "explain": "הגמר ביום שישי 18.12, ואם ננצח הוא יהיה בבית שלנו!"
+        }
+      ],
+      "sources": [
+        "https://infonews.ca/news/8003567/st-louis-city-beats-dallas-2-0-to-advance-to-first-western-conference-final/",
+        "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-advances-to-western-conference-final-with-2-0-win-against-fc-dallas-at-toyota-stadium-on-sunday",
+        "https://en.wikipedia.org/wiki/Roman_B%C3%BCrki",
+        "https://canadiansoccerdaily.com/2026/12/07/vancouver-whitecaps-not-taking-for-granted-chance-to-host-st-louis-in-west-final-potentially-mls-cup",
+        "https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12",
+        "https://voiceonline.com/whitecaps-fc-4-san-jose-earthquakes-2-caps-will-host-western-conference-final-on-saturday/",
+        "https://en.wikipedia.org/wiki/Jeevan_Badwal"
+      ]
     }
   ]
 }
