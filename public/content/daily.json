@@ -585,6 +585,25 @@
         "https://voiceonline.com/whitecaps-fc-4-san-jose-earthquakes-2-caps-will-host-western-conference-final-on-saturday/",
         "https://en.wikipedia.org/wiki/Jeevan_Badwal"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "template": "fact",
+      "title": "שני ניצחונות מהגביע הראשון!",
+      "body": "בשבת ב־7:00 בערב משחקים בגמר המערב נגד סנט לואיס ב־BC Place. שתי הקבוצות רחוקות שני ניצחונות מגביע MLS הראשון שלהן. אם ננצח, הגמר ב־18.12 יהיה אצלנו בבית!",
+      "facts": [
+        "זה המפגש הראשון אי פעם בין הקבוצות בפלייאוף. השנה ניצחו אותנו 3:1 בספטמבר, ובאוקטובר היה 0:0.",
+        "סנט לואיס זכתה בגביע הפתוח של ארה״ב לפני פחות מחודשיים, אחרי 21 משחקים בלי הפסד, שיא של MLS.",
+        "אם ננצח, נארח את גמר MLS ב־BC Place בפעם הראשונה בתולדות המועדון.",
+        "לתומאס מילר יש 35 גביעים בקריירה, והוא רוצה להגיע ל־36. נגד סן חוזה הוא הבקיע פעמיים!",
+        "ריאן גולד הבקיע פעם אחת ובישל שלוש פעמים נגד סן חוזה. הוא השחקן הראשון בהיסטוריית הליגה עם שלושער וגם שלושה בישולים בפלייאוף."
+      ],
+      "big": "2",
+      "bigLabel": "ניצחונות עד הגביע",
+      "sources": [
+        "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-st-louis-city-5-biggest-storylines-for-western-conference-final",
+        "https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12"
+      ]
     }
   ]
 }
