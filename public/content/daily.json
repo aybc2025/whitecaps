@@ -604,6 +604,30 @@
         "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-st-louis-city-5-biggest-storylines-for-western-conference-final",
         "https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "template": "poll",
+      "title": "מי תגיע לגמר מהמזרח?",
+      "body": "אם ננצח בשבת, בגמר MLS נפגוש את ניו אינגלנד או את שרלוט. הן משחקות באותו יום ב־4:30 אחר הצהריים, לפני המשחק שלנו. ניו אינגלנד כבר שיחקה בגמר MLS בעבר, ושרלוט עוד אף פעם. ולמשחק שלנו כבר נמכרו יותר מ־40,000 כרטיסים!",
+      "question": "מי לדעתך תנצח בגמר המזרח?",
+      "options": [
+        {
+          "id": "NE",
+          "label": "ניו אינגלנד"
+        },
+        {
+          "id": "CLT",
+          "label": "שרלוט"
+        }
+      ],
+      "afterPickHe": "בחרת! ביום ראשון נבדוק אם צדקת.",
+      "sources": [
+        "https://www.mlssoccer.com/playoffs/2026/news/audi-2026-mls-cup-playoffs-conference-final-matchups-schedule",
+        "https://www.revolutionsoccer.net/news/matchday-guide-revs-vs-charlotte-fc-audi-2026-mls-cup-playoffs-eastern-conference-final",
+        "https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12",
+        "https://lethbridgeherald.com/sports/national-sports/2026/12/09/its-going-to-be-a-fight-vancouver-whitecaps-brace-for-battle-in-conference-final/"
+      ]
     }
   ]
 }
