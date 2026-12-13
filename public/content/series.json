@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "eliminated": false,
-  "currentStage": "cf",
-  "opponent": "STL",
+  "currentStage": "cup",
+  "opponent": "NE",
   "candidates": [
     {
-      "id": "STL",
-      "nameHe": "סנט לואיס",
-      "cityHe": "סנט לואיס"
+      "id": "NE",
+      "nameHe": "ניו אינגלנד",
+      "cityHe": "ניו אינגלנד"
     }
   ],
   "games": [
     {
       "n": 1,
-      "kickoff": "2026-12-12T19:00:00-07:00",
+      "kickoff": "2026-12-18T19:00:00-07:00",
       "home": true,
       "venueHe": "BC Place",
       "ifNeeded": false,

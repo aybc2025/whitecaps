@@ -667,6 +667,33 @@
         "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-fc-vs-st-louis-city-how-to-watch-stream-western-conference-final",
         "https://www.mlssoccer.com/news/vancouver-whitecaps-st-louis-city-clash-for-western-conference-crown"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "template": "recap",
+      "stage": "cf",
+      "gameN": 1,
+      "title": "אלופי המערב! 2:0 ועולים לגמר MLS",
+      "us": 2,
+      "them": 0,
+      "pensUs": null,
+      "pensThem": null,
+      "opponentHe": "סנט לואיס",
+      "body": "בריאן וייט הבקיע שני שערים, ויוהיי טקאוקה עצר שלוש בעיטות ולא ספג אף שער. זה הניצחון השביעי שלנו ברצף! 50,240 אוהדים מילאו את BC Place. עכשיו נשאר משחק אחד על הגביע, נגד ניו אינגלנד, שניצחה את שרלוט 2:0.",
+      "nextHe": "גמר MLS: יום שישי 18.12 ב־7:00 בערב ב־BC Place. זו הפעם הראשונה שגמר MLS משוחק בוונקובר!",
+      "pollRef": "2026-12-10",
+      "pollAnswer": "NE",
+      "pollRightHe": "ניחשת נכון! ניו אינגלנד ניצחה את שרלוט.",
+      "pollWrongHe": "הפעם ניצחה ניו אינגלנד. ניסיון יפה!",
+      "sources": [
+        "https://www.whitecapsfc.com/news/one-to-go-match-report-powered-by-sophos",
+        "https://www.mlssoccer.com/news/mls-cup-return-vancouver-whitecaps-fc-defeat-st-louis-city",
+        "https://www.mlssoccer.com/playoffs/2026/news/brian-white-brace-books-vancouver-whitecaps-mls-cup-return",
+        "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-falls-in-western-conference-final-to-vancouver-whitecaps-fc-at-bc-place",
+        "https://www.revolutionsoccer.net/news/recap-revolution-advance-to-mls-cup-final-with-2-0-win-over-charlotte-fc",
+        "https://www.bcplace.com/?event=mls-cup-finals-2026",
+        "https://www.espn.com/soccer/match/_/gameId/401938810/st-louis-city-sc-vancouver-whitecaps"
+      ]
     }
   ]
 }
