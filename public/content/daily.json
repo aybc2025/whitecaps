@@ -694,6 +694,61 @@
         "https://www.bcplace.com/?event=mls-cup-finals-2026",
         "https://www.espn.com/soccer/match/_/gameId/401938810/st-louis-city-sc-vancouver-whitecaps"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "template": "quiz",
+      "title": "חידון: מכירים את ניו אינגלנד?",
+      "body": "ביום שישי ב־7:00 בערב משחקים בגמר MLS נגד ניו אינגלנד. לפני המשחק הגדול, בואו נכיר את היריבה!",
+      "questions": [
+        {
+          "q": "מי הקפטן של ניו אינגלנד?",
+          "options": [
+            "קרלס חיל",
+            "בריאן וייט",
+            "ריאן גולד"
+          ],
+          "answer": 0,
+          "explain": "קרלס חיל מספרד, עם חולצה מספר 10. בפלייאוף הזה הוא כבר הבקיע פעמיים שער ניצחון בדקה 89!"
+        },
+        {
+          "q": "מי השוער של ניו אינגלנד?",
+          "options": [
+            "יוהיי טקאוקה",
+            "מאט טרנר",
+            "רומן בירקי"
+          ],
+          "answer": 1,
+          "explain": "מאט טרנר, שוער של נבחרת ארצות הברית. בגמר המזרח הוא לא ספג אף שער."
+        },
+        {
+          "q": "כמה פעמים ניו אינגלנד זכתה בגביע MLS?",
+          "options": [
+            "שלוש פעמים",
+            "פעם אחת",
+            "עוד אף פעם"
+          ],
+          "answer": 2,
+          "explain": "זה הגמר השישי שלה, והיא עדיין מחכה לגביע הראשון. גם וייטקאפס מחפשת את הגביע הראשון שלה!"
+        },
+        {
+          "q": "איפה ישחקו את הגמר ביום שישי?",
+          "options": [
+            "בבית של ניו אינגלנד",
+            "ב־BC Place בוונקובר",
+            "בשרלוט"
+          ],
+          "answer": 1,
+          "explain": "אצלנו בבית! זו הפעם הראשונה שגמר MLS משוחק בוונקובר."
+        }
+      ],
+      "sources": [
+        "https://www.mlssoccer.com/news/mls-cup-2026-is-set-vancouver-whitecaps-fc-vs-new-england-revolution",
+        "https://www.mlssoccer.com/news/vancouver-whitecaps-fc-to-host-the-new-england-revolution-in-2026-mls-cup-presented-by-audi",
+        "https://en.wikipedia.org/wiki/Carles_Gil",
+        "https://thesportsencounter.com/2026/12/13/mls-cup-2026-vancouver-new-england-championship-history/",
+        "https://voiceonline.com/whitecaps-fc-2-st-louis-city-sc-0-caps-set-to-host-mls-cup-december-18/"
+      ]
     }
   ]
 }
