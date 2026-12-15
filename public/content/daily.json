@@ -749,6 +749,26 @@
         "https://thesportsencounter.com/2026/12/13/mls-cup-2026-vancouver-new-england-championship-history/",
         "https://voiceonline.com/whitecaps-fc-2-st-louis-city-sc-0-caps-set-to-host-mls-cup-december-18/"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "template": "fact",
+      "title": "גמר MLS בוונקובר – בפעם הראשונה!",
+      "body": "בעוד שלושה ימים, ביום שישי ב־7:00 בערב, וונקובר מארחת גמר MLS בפעם הראשונה אי פעם! שתי הקבוצות מחפשות את הגביע הראשון שלהן, ואנחנו משחקים בבית ב־BC Place.",
+      "facts": [
+        "זה גמר MLS הראשון שמתקיים אי פעם בוונקובר!",
+        "זה גמר MLS רביעי בקנדה. שלושת הקודמים היו בטורונטו, והאחרון שבהם ב־2017.",
+        "בגמר המערב הגיעו 50,240 אוהדים, שיא של MLS למשחק גמר מערב!",
+        "שנה שעברה הפסדנו בגמר במיאמי 3:1. עכשיו מנסים שוב, הפעם בבית מול האוהדים שלנו.",
+        "גם וייטקאפס וגם ניו אינגלנד מחפשות את הגביע הראשון שלהן."
+      ],
+      "big": "50,240",
+      "bigLabel": "אוהדים בגמר המערב, שיא של MLS",
+      "sources": [
+        "https://www.whitecapsfc.com/news/tickets-on-sale-monday-for-mls-cup-at-bc-place",
+        "https://www.si.com/soccer/when-where-2026-mls-cup-final-vancouver-whitecaps-new-england-revolution",
+        "https://www.mlssoccer.com/playoffs/2026/news/new-england-revolution-vancouver-whitecaps-eye-final-step-in-mls-cup"
+      ]
     }
   ]
 }
