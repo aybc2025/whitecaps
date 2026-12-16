@@ -769,6 +769,28 @@
         "https://www.si.com/soccer/when-where-2026-mls-cup-final-vancouver-whitecaps-new-england-revolution",
         "https://www.mlssoccer.com/playoffs/2026/news/new-england-revolution-vancouver-whitecaps-eye-final-step-in-mls-cup"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "template": "poll",
+      "title": "מי תבקיע ראשונה בגמר?",
+      "body": "ביום שישי ב־7:00 בערב משחקים בגמר MLS ב־BC Place! וייטקאפס ניצחה שבעה משחקים ברצף, ובריאן וייט הבקיע 20 שערים העונה, הכי הרבה בחייו. ניו אינגלנד עוד לא זכתה בגביע אף פעם.",
+      "question": "מי לדעתך תבקיע את השער הראשון בגמר?",
+      "options": [
+        {
+          "id": "WFC",
+          "label": "וייטקאפס"
+        },
+        {
+          "id": "NE",
+          "label": "ניו אינגלנד"
+        }
+      ],
+      "afterPickHe": "בחרת! ביום שבת נבדוק אם צדקת.",
+      "sources": [
+        "https://www.mlssoccer.com/news/mls-cup-2026-your-guide-to-vancouver-whitecaps-vs-new-england-revolution",
+        "https://www.tsn.ca/soccer/mls/article/whitecaps-seek-mls-cup-final-redemption-against-revolution-on-tsn/"
+      ]
     }
   ]
 }
