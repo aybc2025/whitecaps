@@ -810,6 +810,25 @@
         "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-new-england-revolution-how-to-watch-stream-mls-cup-2026",
         "https://www.mlssoccer.com/news/vancouver-whitecaps-savor-historic-mls-cup-return"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "template": "matchDay",
+      "stage": "cup",
+      "gameN": 1,
+      "title": "היום הגמר הגדול! וייטקאפס נגד ניו אינגלנד",
+      "body": "היום ב־7:00 בערב משחקים גמר MLS ב־BC Place, אצלנו בבית! מחכים ליותר מ־50,000 אוהדים. אם ננצח, נקבל את הגביע הראשון בהיסטוריה של וייטקאפס, בעונה ה־16 שלנו ב־MLS. ניו אינגלנד גם מחכה לגביע הראשון שלה, אז זה יהיה משחק צמוד. אפשר לצפות בערוץ TSN.",
+      "checklist": [
+        "ללבוש משהו כחול",
+        "לקחת את השלט שהכנו",
+        "לנחש מה תהיה התוצאה",
+        "ללחוץ על כפתור הגול כשנבקיע"
+      ],
+      "sources": [
+        "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-new-england-revolution-how-to-watch-stream-mls-cup-2026",
+        "https://www.mlssoccer.com/news/mls-cup-2026-your-guide-to-vancouver-whitecaps-vs-new-england-revolution",
+        "https://www.boston.com/sports/new-england-revolution/2026/12/15/revolution-mls-cup-vancouver-job-is-not-done/"
+      ]
     }
   ]
 }
